@@ -1,0 +1,62 @@
+{
+ "Schizophrenia|Elastic Net|AB": [
+  0.528061224489796,
+  0.5586734693877551,
+  0.5433673469387755
+ ],
+ "Schizophrenia|Elastic Net|COH": [
+  0.4413265306122449,
+  0.5127551020408163,
+  0.48724489795918363
+ ],
+ "Schizophrenia|Elastic Net|AB+COH": [
+  0.4872448979591837,
+  0.5127551020408163,
+  0.528061224489796
+ ],
+ "Schizophrenia|Random Forest|AB": [
+  0.8163265306122449,
+  0.8596938775510203,
+  0.7066326530612245
+ ],
+ "Schizophrenia|Random Forest|COH": [
+  0.7321428571428573,
+  0.6683673469387755,
+  0.596938775510204
+ ],
+ "Schizophrenia|Random Forest|AB+COH": [
+  0.7933673469387754,
+  0.7525510204081634,
+  0.5816326530612246
+ ],
+ "Depressive disorder|Elastic Net|AB": [
+  0.9488095238095238,
+  0.9809523809523809,
+  0.9416666666666667
+ ],
+ "Depressive disorder|Elastic Net|COH": [
+  0.9095238095238095,
+  0.9083333333333332,
+  0.9166666666666666
+ ],
+ "Depressive disorder|Elastic Net|AB+COH": [
+  0.925,
+  0.9547619047619047,
+  0.9404761904761905
+ ],
+ "Depressive disorder|Random Forest|AB": [
+  0.9523809523809523,
+  0.9589285714285714,
+  0.9428571428571428
+ ],
+ "Depressive disorder|Random Forest|COH": [
+  0.8511904761904762,
+  0.8279761904761904,
+  0.8202380952380953
+ ],
+ "Depressive disorder|Random Forest|AB+COH": [
+  0.9101190476190477,
+  0.8946428571428573,
+  0.8559523809523809
+ ]
+}

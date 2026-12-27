@@ -1,0 +1,8 @@
+{
+ "Cascadă (binar → 6 boli)": 0.29296123118581285,
+ "Stacking (RF+EN+SVM)": 0.2817356634123704,
+ "Gradient boosting": 0.2557776148206015,
+ "Random Forest reglat": 0.2973,
+ "Elastic Net reglat": 0.30145920151428374,
+ "Random Forest implicit": 0.2503478650988526
+}

@@ -1,0 +1,110 @@
+{
+ "Schizophrenia|Elastic Net|AB": {
+  "extern": [
+   0.5918367346938775,
+   0.5918367346938775,
+   0.5918367346938775
+  ],
+  "n_pastrati": 146,
+  "n_total": 169
+ },
+ "Schizophrenia|Elastic Net|COH": {
+  "extern": [
+   0.3112244897959183,
+   0.3112244897959183,
+   0.3112244897959183
+  ],
+  "n_pastrati": 146,
+  "n_total": 169
+ },
+ "Schizophrenia|Elastic Net|AB+COH": {
+  "extern": [
+   0.46938775510204084,
+   0.46938775510204084,
+   0.46938775510204084
+  ],
+  "n_pastrati": 146,
+  "n_total": 169
+ },
+ "Schizophrenia|Random Forest|AB": {
+  "extern": [
+   0.6352040816326531,
+   0.6479591836734693,
+   0.6071428571428572
+  ],
+  "n_pastrati": 146,
+  "n_total": 169
+ },
+ "Schizophrenia|Random Forest|COH": {
+  "extern": [
+   0.18622448979591838,
+   0.375,
+   0.26785714285714285
+  ],
+  "n_pastrati": 146,
+  "n_total": 169
+ },
+ "Schizophrenia|Random Forest|AB+COH": {
+  "extern": [
+   0.5204081632653061,
+   0.47959183673469385,
+   0.4566326530612245
+  ],
+  "n_pastrati": 146,
+  "n_total": 169
+ },
+ "Depressive disorder|Elastic Net|AB": {
+  "extern": [
+   0.37380952380952376,
+   0.37380952380952376,
+   0.37380952380952376
+  ],
+  "n_pastrati": 185,
+  "n_total": 239
+ },
+ "Depressive disorder|Elastic Net|COH": {
+  "extern": [
+   0.3380952380952381,
+   0.3380952380952381,
+   0.3380952380952381
+  ],
+  "n_pastrati": 185,
+  "n_total": 239
+ },
+ "Depressive disorder|Elastic Net|AB+COH": {
+  "extern": [
+   0.2571428571428571,
+   0.2571428571428571,
+   0.2571428571428571
+  ],
+  "n_pastrati": 185,
+  "n_total": 239
+ },
+ "Depressive disorder|Random Forest|AB": {
+  "extern": [
+   0.3410714285714286,
+   0.3488095238095238,
+   0.32261904761904764
+  ],
+  "n_pastrati": 185,
+  "n_total": 239
+ },
+ "Depressive disorder|Random Forest|COH": {
+  "extern": [
+   0.33095238095238094,
+   0.35773809523809524,
+   0.3505952380952381
+  ],
+  "n_pastrati": 185,
+  "n_total": 239
+ },
+ "Depressive disorder|Random Forest|AB+COH": {
+  "extern": [
+   0.37202380952380953,
+   0.381547619047619,
+   0.37083333333333335
+  ],
+  "n_pastrati": 185,
+  "n_total": 239
+ }
+}

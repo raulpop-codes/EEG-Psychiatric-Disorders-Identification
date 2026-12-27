@@ -1,0 +1,450 @@
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9400560224089636, "AUC fold": 1.0, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9512605042016806, "AUC fold": 0.9416666666666667, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 1}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.947415329768271, "AUC fold": 0.9818181818181818, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.9408454290807231, "AUC fold": 0.9090909090909092, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 3}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9584160937102114, "AUC fold": 0.8727272727272727, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 4}
+{"set ales": "beta FC", "C ales": 0.1, "scor intern": 0.9455026455026456, "AUC fold": 0.9166666666666667, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 5}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9388110799875505, "AUC fold": 1.0, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 6}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9494553376906317, "AUC fold": 0.8981481481481483, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 7}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.936445689386866, "AUC fold": 0.962962962962963, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 8}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9411764705882353, "AUC fold": 0.9351851851851851, "tulburare": "Schizophrenia", "împărțirea": 0, "fold": 9}
+{"set ales": "toate PSD+FC", "C ales": 0.1, "scor intern": 0.8499165623696288, "AUC fold": 0.7555555555555555, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8202301487971075, "AUC fold": 0.9094650205761318, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8302357113057989, "AUC fold": 0.8765432098765432, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8297768043387567, "AUC fold": 0.8888888888888888, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8236910721735502, "AUC fold": 0.8477366255144033, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8481348213044082, "AUC fold": 0.7366255144032922, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8294117647058823, "AUC fold": 0.823076923076923, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "delta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8242647058823529, "AUC fold": 0.7076923076923077, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8269607843137254, "AUC fold": 0.8384615384615385, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8272058823529411, "AUC fold": 0.8653846153846154, "tulburare": "Mood disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "theta PSD", "C ales": 0.31622776601683794, "scor intern": 0.894613003095975, "AUC fold": 0.7363636363636363, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.885077399380805, "AUC fold": 0.9636363636363636, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.918297213622291, "AUC fold": 0.76, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8992260061919504, "AUC fold": 0.82, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9043653250773994, "AUC fold": 0.7300000000000001, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.9079566563467492, "AUC fold": 0.8282828282828283, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8918713450292397, "AUC fold": 0.9191919191919191, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8727450980392156, "AUC fold": 0.898989898989899, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "theta PSD+FC", "C ales": 1.0, "scor intern": 0.8725765393876849, "AUC fold": 0.8484848484848486, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8687788097695218, "AUC fold": 0.9797979797979798, "tulburare": "Anxiety disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "alpha PSD", "C ales": 3.1622776601683795, "scor intern": 0.7062091503267973, "AUC fold": 0.78, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "alpha FC", "C ales": 1.0, "scor intern": 0.7576797385620915, "AUC fold": 0.6749999999999999, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.7078431372549019, "AUC fold": 0.6249999999999999, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "alpha FC", "C ales": 1.0, "scor intern": 0.6792483660130718, "AUC fold": 0.7999999999999999, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.738562091503268, "AUC fold": 0.65, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "alpha FC", "C ales": 3.1622776601683795, "scor intern": 0.753921568627451, "AUC fold": 0.7555555555555556, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.6767973856209151, "AUC fold": 0.888888888888889, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "delta PSD", "C ales": 0.31622776601683794, "scor intern": 0.7376633986928104, "AUC fold": 0.6444444444444446, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.6873366013071895, "AUC fold": 0.688888888888889, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "alpha PSD", "C ales": 1.0, "scor intern": 0.6962418300653594, "AUC fold": 0.6222222222222222, "tulburare": "Obsessive compulsive disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "alpha PSD", "C ales": 1.0, "scor intern": 0.838722868826675, "AUC fold": 0.7473684210526316, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "delta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8193002691272587, "AUC fold": 0.7953216374269005, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "beta FC", "C ales": 0.31622776601683794, "scor intern": 0.8317628417974439, "AUC fold": 0.8304093567251463, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "beta FC", "C ales": 0.31622776601683794, "scor intern": 0.809688581314879, "AUC fold": 0.9590643274853801, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "gamma PSD", "C ales": 1.0, "scor intern": 0.8172975429030792, "AUC fold": 0.888888888888889, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "beta FC", "C ales": 1.0, "scor intern": 0.8282350611070333, "AUC fold": 0.8713450292397662, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "theta PSD+FC", "C ales": 0.1, "scor intern": 0.8425920100660585, "AUC fold": 0.7777777777777777, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.8342875117961623, "AUC fold": 0.8444444444444444, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "alpha PSD", "C ales": 1.0, "scor intern": 0.8241690258991298, "AUC fold": 0.8777777777777778, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "gamma PSD+FC", "C ales": 1.0, "scor intern": 0.8280067107056727, "AUC fold": 0.7555555555555555, "tulburare": "Addictive disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8989304812834223, "AUC fold": 0.8307692307692308, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "delta FC", "C ales": 0.03162277660168379, "scor intern": 0.8796326435712626, "AUC fold": 0.9538461538461539, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "alpha FC", "C ales": 0.31622776601683794, "scor intern": 0.8784998320803947, "AUC fold": 0.9914529914529914, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8880570409982175, "AUC fold": 0.9230769230769232, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "alpha FC", "C ales": 0.31622776601683794, "scor intern": 0.9019452840424707, "AUC fold": 0.8974358974358975, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.8896626107623551, "AUC fold": 0.8717948717948719, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9141052468418197, "AUC fold": 0.8290598290598292, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.89923273657289, "AUC fold": 0.9083333333333333, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8910485933503838, "AUC fold": 0.9416666666666667, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8849104859335037, "AUC fold": 0.9833333333333334, "tulburare": "Trauma and stress related disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8400653594771242, "AUC fold": 0.8150000000000001, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8436601307189541, "AUC fold": 0.875, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8640056022408963, "AUC fold": 0.77, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8392530345471523, "AUC fold": 0.9299999999999999, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "theta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8389822595704949, "AUC fold": 0.888888888888889, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "gamma FC", "C ales": 0.1, "scor intern": 0.8394304388422034, "AUC fold": 0.8666666666666667, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8387394957983194, "AUC fold": 0.9388888888888889, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8624649859943977, "AUC fold": 0.8, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8415686274509803, "AUC fold": 0.8111111111111111, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8552287581699346, "AUC fold": 0.7947368421052631, "tulburare": "Depressive disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8539215686274509, "AUC fold": 0.8714285714285714, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8392156862745098, "AUC fold": 0.8857142857142857, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.878582202111614, "AUC fold": 0.7000000000000001, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8496229260935143, "AUC fold": 0.8333333333333334, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8481146304675716, "AUC fold": 0.95, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8425381263616558, "AUC fold": 0.5873015873015873, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8210239651416122, "AUC fold": 0.8253968253968254, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8702614379084966, "AUC fold": 0.7301587301587301, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8131808278867101, "AUC fold": 0.9841269841269841, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.8298474945533769, "AUC fold": 0.8412698412698413, "tulburare": "Bipolar disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.9108021390374332, "AUC fold": 0.6833333333333333, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8797860962566844, "AUC fold": 0.9166666666666667, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.9165775401069517, "AUC fold": 0.6666666666666667, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8698395721925133, "AUC fold": 0.9166666666666667, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9074866310160428, "AUC fold": 0.68, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8768270944741532, "AUC fold": 0.9444444444444444, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8703208556149733, "AUC fold": 0.9814814814814814, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8935769459298871, "AUC fold": 0.8333333333333334, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.9073796791443849, "AUC fold": 0.7592592592592593, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8740463458110517, "AUC fold": 0.9074074074074074, "tulburare": "Panic disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.89640522875817, "AUC fold": 0.92, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "alpha PSD+FC", "C ales": 1.0, "scor intern": 0.9246732026143789, "AUC fold": 0.8600000000000001, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8988562091503267, "AUC fold": 0.92, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "alpha PSD+FC", "C ales": 3.1622776601683795, "scor intern": 0.8913398692810457, "AUC fold": 0.9750000000000001, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8972222222222224, "AUC fold": 0.9750000000000001, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "alpha FC", "C ales": 3.1622776601683795, "scor intern": 0.9093954248366012, "AUC fold": 0.7777777777777779, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.9044934640522875, "AUC fold": 0.8888888888888888, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8827614379084967, "AUC fold": 1.0, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8977124183006536, "AUC fold": 0.9111111111111112, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "theta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9424019607843137, "AUC fold": 0.6000000000000001, "tulburare": "Social anxiety disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8673683198769705, "AUC fold": 0.9777777777777777, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8703335255670895, "AUC fold": 0.8333333333333333, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8697568242983469, "AUC fold": 0.9666666666666667, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.9015570934256054, "AUC fold": 0.9555555555555556, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "toate PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8714100346020761, "AUC fold": 0.8777777777777778, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "beta FC", "C ales": 3.1622776601683795, "scor intern": 0.878114186851211, "AUC fold": 0.6555555555555556, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.9178200692041522, "AUC fold": 0.8222222222222223, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "highbeta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8819204152249135, "AUC fold": 0.7444444444444445, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.860145136485967, "AUC fold": 0.9753086419753085, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "beta FC", "C ales": 1.0, "scor intern": 0.8781502306805073, "AUC fold": 0.888888888888889, "tulburare": "Alcohol use disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.7942474048442907, "AUC fold": 0.8444444444444444, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.8058391003460208, "AUC fold": 0.9222222222222223, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8141868512110728, "AUC fold": 0.8222222222222222, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.7993079584775087, "AUC fold": 0.8555555555555555, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.8102508650519031, "AUC fold": 0.7000000000000001, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "highbeta PSD", "C ales": 0.31622776601683794, "scor intern": 0.7926206266820452, "AUC fold": 0.7888888888888889, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "highbeta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8039239715494041, "AUC fold": 0.6666666666666667, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.7799716455209535, "AUC fold": 0.8888888888888888, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.790229719338716, "AUC fold": 0.8765432098765432, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.8172914263744714, "AUC fold": 0.7037037037037037, "tulburare": "Behavioral addiction disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9398692810457516, "AUC fold": 0.96, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9349019607843138, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.9300653594771242, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9564705882352941, "AUC fold": 0.86, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9398692810457516, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.9289760348583878, "AUC fold": 0.9074074074074074, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9424110384894698, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.9352941176470588, "AUC fold": 0.8, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9578503994190269, "AUC fold": 0.9111111111111111, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9338562091503269, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "delta PSD", "C ales": 10.0, "scor intern": 0.892436974789916, "AUC fold": 0.65, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "delta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9207282913165267, "AUC fold": 0.65, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.8567382508558978, "AUC fold": 0.8888888888888888, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8998132586367881, "AUC fold": 0.8611111111111112, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8913476501711795, "AUC fold": 0.7777777777777779, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "theta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8560535325241208, "AUC fold": 0.8333333333333334, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8787270463741053, "AUC fold": 0.8888888888888888, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "theta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8596638655462184, "AUC fold": 0.8666666666666667, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "theta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8588235294117647, "AUC fold": 0.7333333333333334, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.9154061624649861, "AUC fold": 0.5333333333333333, "tulburare": "Acute stress disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9638655462184873, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 0}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9756302521008402, "AUC fold": 0.925, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 1}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9731092436974791, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 2}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9882352941176471, "AUC fold": 0.9333333333333333, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9663865546218486, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 4}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9614534702769998, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 5}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9695455960161843, "AUC fold": 0.9722222222222222, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 6}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9685496420790539, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 7}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9767818238406474, "AUC fold": 0.9722222222222222, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 8}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9591192032368504, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 0, "fold": 9}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9585434173669467, "AUC fold": 0.8999999999999999, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9540616246498599, "AUC fold": 0.9583333333333333, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 1}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9440539852304559, "AUC fold": 0.9636363636363637, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 2}
+{"set ales": "highbeta PSD", "C ales": 0.1, "scor intern": 0.9568118156353449, "AUC fold": 0.7363636363636364, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 3}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9427043544690603, "AUC fold": 1.0, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 4}
+{"set ales": "beta FC", "C ales": 0.1, "scor intern": 0.9450980392156862, "AUC fold": 0.8518518518518519, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 5}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.9276065981948335, "AUC fold": 1.0, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 6}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9405851229380641, "AUC fold": 0.9907407407407407, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 7}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9463118580765639, "AUC fold": 0.9259259259259259, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 8}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9307812013694367, "AUC fold": 0.9722222222222222, "tulburare": "Schizophrenia", "împărțirea": 1, "fold": 9}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8345536086775136, "AUC fold": 0.8481481481481481, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8437056737588652, "AUC fold": 0.7942386831275721, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8353393130301766, "AUC fold": 0.9259259259259259, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "toate PSD+FC", "C ales": 0.03162277660168379, "scor intern": 0.8536782088722014, "AUC fold": 0.6748971193415638, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8318505771102768, "AUC fold": 0.925925925925926, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8295195383117786, "AUC fold": 0.8024691358024691, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8338235294117646, "AUC fold": 0.8500000000000001, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8301470588235293, "AUC fold": 0.9038461538461539, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8328431372549019, "AUC fold": 0.8384615384615384, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8470588235294118, "AUC fold": 0.7653846153846154, "tulburare": "Mood disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.884829721362229, "AUC fold": 0.8636363636363638, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8929411764705882, "AUC fold": 0.8454545454545455, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8839938080495356, "AUC fold": 0.9299999999999999, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8991331269349845, "AUC fold": 0.77, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8908668730650156, "AUC fold": 0.81, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.8940901272789817, "AUC fold": 0.7373737373737373, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.894110767113863, "AUC fold": 0.9393939393939394, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8985208118335054, "AUC fold": 0.8181818181818182, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8828930168558651, "AUC fold": 0.9393939393939393, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "alpha PSD", "C ales": 1.0, "scor intern": 0.8679772961816304, "AUC fold": 0.8686868686868687, "tulburare": "Anxiety disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.717156862745098, "AUC fold": 0.64, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "alpha PSD", "C ales": 3.1622776601683795, "scor intern": 0.7339869281045751, "AUC fold": 0.65, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "alpha FC", "C ales": 3.1622776601683795, "scor intern": 0.6704248366013071, "AUC fold": 0.6000000000000001, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "alpha FC", "C ales": 3.1622776601683795, "scor intern": 0.7094771241830066, "AUC fold": 0.8500000000000001, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "alpha FC", "C ales": 0.31622776601683794, "scor intern": 0.7011437908496733, "AUC fold": 0.44999999999999996, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "alpha FC", "C ales": 10.0, "scor intern": 0.6954248366013072, "AUC fold": 0.5333333333333334, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "theta FC", "C ales": 1.0, "scor intern": 0.6462418300653595, "AUC fold": 0.8, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.768218954248366, "AUC fold": 0.48888888888888893, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.6665032679738562, "AUC fold": 0.9555555555555556, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.6928921568627451, "AUC fold": 0.5777777777777777, "tulburare": "Obsessive compulsive disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "gamma PSD", "C ales": 1.0, "scor intern": 0.8247771836007131, "AUC fold": 0.8894736842105263, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8551233208672656, "AUC fold": 0.7134502923976609, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.837419174443396, "AUC fold": 0.824561403508772, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "beta FC", "C ales": 0.31622776601683794, "scor intern": 0.8359640231612551, "AUC fold": 0.7660818713450293, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.8257616534433143, "AUC fold": 0.8128654970760234, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "beta FC", "C ales": 0.31622776601683794, "scor intern": 0.8398622907273425, "AUC fold": 0.9181286549707602, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "beta FC", "C ales": 1.0, "scor intern": 0.8352521757366048, "AUC fold": 0.8277777777777777, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.8194925028835064, "AUC fold": 0.8555555555555556, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "theta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8147740379574289, "AUC fold": 0.911111111111111, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "beta FC", "C ales": 0.31622776601683794, "scor intern": 0.8081157596728531, "AUC fold": 0.8722222222222222, "tulburare": "Addictive disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8935596372936526, "AUC fold": 0.8692307692307693, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8841664729132761, "AUC fold": 0.976923076923077, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "alpha PSD+FC", "C ales": 1.0, "scor intern": 0.8962928517915731, "AUC fold": 0.9230769230769231, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "theta PSD+FC", "C ales": 0.1, "scor intern": 0.8810444599447157, "AUC fold": 0.9230769230769231, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "theta PSD+FC", "C ales": 0.1, "scor intern": 0.8962993102379292, "AUC fold": 0.7777777777777778, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "alpha FC", "C ales": 0.31622776601683794, "scor intern": 0.9147459247203493, "AUC fold": 0.7606837606837608, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8885879252886925, "AUC fold": 1.0, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9002557544757032, "AUC fold": 0.8416666666666667, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "theta PSD+FC", "C ales": 0.1, "scor intern": 0.8951406649616368, "AUC fold": 0.8500000000000001, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9099744245524297, "AUC fold": 0.8583333333333334, "tulburare": "Trauma and stress related disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.846031746031746, "AUC fold": 0.915, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8418394024276378, "AUC fold": 0.875, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.844154995331466, "AUC fold": 0.865, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8435574229691877, "AUC fold": 0.9099999999999999, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "toate FC", "C ales": 0.1, "scor intern": 0.834920634920635, "AUC fold": 0.8833333333333333, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8640616246498599, "AUC fold": 0.8055555555555556, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8417927170868348, "AUC fold": 0.8722222222222221, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8511764705882353, "AUC fold": 0.7333333333333334, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8611764705882352, "AUC fold": 0.8222222222222223, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8480392156862745, "AUC fold": 0.8157894736842105, "tulburare": "Depressive disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.85, "AUC fold": 0.9714285714285714, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8813725490196077, "AUC fold": 0.6857142857142857, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8614630467571643, "AUC fold": 0.7833333333333333, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8596530920060331, "AUC fold": 0.6666666666666666, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8468325791855204, "AUC fold": 0.9166666666666667, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8410675381263616, "AUC fold": 0.8571428571428571, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8278867102396514, "AUC fold": 0.873015873015873, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8527777777777779, "AUC fold": 0.7301587301587301, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8154684095860567, "AUC fold": 0.9682539682539683, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8453159041394336, "AUC fold": 0.9047619047619048, "tulburare": "Bipolar disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.9018181818181817, "AUC fold": 0.7666666666666667, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "delta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8888770053475936, "AUC fold": 0.8833333333333334, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "toate FC", "C ales": 0.1, "scor intern": 0.9037433155080213, "AUC fold": 0.8166666666666667, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8942245989304813, "AUC fold": 0.8833333333333333, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9025668449197861, "AUC fold": 0.7000000000000001, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.903202614379085, "AUC fold": 0.7222222222222222, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8785145573380868, "AUC fold": 0.962962962962963, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8979916815210933, "AUC fold": 0.7962962962962964, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8814616755793226, "AUC fold": 0.8703703703703703, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8840225787284611, "AUC fold": 0.9074074074074074, "tulburare": "Panic disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8890522875816993, "AUC fold": 1.0, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8980392156862745, "AUC fold": 0.8599999999999999, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "gamma FC", "C ales": 1.0, "scor intern": 0.9423202614379085, "AUC fold": 0.68, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "alpha PSD+FC", "C ales": 1.0, "scor intern": 0.9086601307189541, "AUC fold": 0.9, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "beta FC", "C ales": 1.0, "scor intern": 0.9086601307189541, "AUC fold": 0.9500000000000001, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "gamma FC", "C ales": 1.0, "scor intern": 0.8884803921568627, "AUC fold": 0.8666666666666667, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8928104575163399, "AUC fold": 0.9555555555555555, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "alpha PSD+FC", "C ales": 10.0, "scor intern": 0.9031045751633986, "AUC fold": 0.7777777777777778, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.9042483660130719, "AUC fold": 0.8444444444444444, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.9082516339869281, "AUC fold": 0.7555555555555555, "tulburare": "Social anxiety disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.898154555940023, "AUC fold": 0.788888888888889, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8638624567474048, "AUC fold": 0.8, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.884544405997693, "AUC fold": 0.9777777777777777, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "highbeta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8465397923875433, "AUC fold": 0.8777777777777778, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8679930795847749, "AUC fold": 0.9222222222222222, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8594723183391002, "AUC fold": 0.8111111111111111, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8887110726643599, "AUC fold": 0.8777777777777778, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8996107266435984, "AUC fold": 0.8555555555555556, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8850706459054211, "AUC fold": 0.9753086419753086, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "beta PSD", "C ales": 10.0, "scor intern": 0.8795631487889274, "AUC fold": 0.8518518518518519, "tulburare": "Alcohol use disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "toate PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8101643598615917, "AUC fold": 0.888888888888889, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.788235294117647, "AUC fold": 0.8888888888888888, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "toate FC", "C ales": 0.31622776601683794, "scor intern": 0.7973615916955017, "AUC fold": 0.9666666666666666, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8225346020761245, "AUC fold": 0.7111111111111111, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.823529411764706, "AUC fold": 0.8222222222222222, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.7978662053056516, "AUC fold": 0.8888888888888888, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.7886461937716263, "AUC fold": 0.9333333333333333, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.8100297962322184, "AUC fold": 0.8222222222222223, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "beta FC", "C ales": 3.1622776601683795, "scor intern": 0.813107939254133, "AUC fold": 0.7530864197530864, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8442714340638217, "AUC fold": 0.8765432098765432, "tulburare": "Behavioral addiction disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9286274509803922, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.9623529411764705, "AUC fold": 0.78, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9375163398692811, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.9351633986928105, "AUC fold": 0.98, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9362091503267974, "AUC fold": 0.96, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9400000000000001, "AUC fold": 0.9814814814814814, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.9550472040668119, "AUC fold": 0.9444444444444445, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.926477850399419, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.946884531590414, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9440522875816993, "AUC fold": 0.9333333333333333, "tulburare": "Posttraumatic stress disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8478991596638655, "AUC fold": 0.9750000000000001, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8868347338935573, "AUC fold": 0.75, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8800809212573919, "AUC fold": 0.5555555555555556, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "delta PSD", "C ales": 10.0, "scor intern": 0.889153439153439, "AUC fold": 0.6944444444444444, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8751633986928106, "AUC fold": 0.8611111111111112, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "theta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8819483348895114, "AUC fold": 0.75, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "delta PSD", "C ales": 10.0, "scor intern": 0.8535636476812949, "AUC fold": 1.0, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "delta PSD", "C ales": 10.0, "scor intern": 0.8728291316526612, "AUC fold": 0.7666666666666666, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.8840336134453782, "AUC fold": 0.7666666666666666, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8680672268907562, "AUC fold": 0.8666666666666667, "tulburare": "Acute stress disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "delta FC", "C ales": 10.0, "scor intern": 0.9761904761904763, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 0}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9778711484593838, "AUC fold": 0.9750000000000001, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 1}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9714285714285713, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 2}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9848739495798318, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9747899159663864, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 4}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9769530034235917, "AUC fold": 0.9722222222222222, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 5}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9586056644880173, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 6}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.960799875505758, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 7}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9645035792094616, "AUC fold": 0.9444444444444444, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 8}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9557578586990351, "AUC fold": 0.9722222222222222, "tulburare": "Adjustment disorder", "împărțirea": 1, "fold": 9}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.938375350140056, "AUC fold": 0.8833333333333333, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9467787114845938, "AUC fold": 0.9750000000000001, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 1}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9515406162464985, "AUC fold": 0.8545454545454545, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 2}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9408454290807231, "AUC fold": 0.9818181818181819, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 3}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9395212630506748, "AUC fold": 1.0, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 4}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9428882664176781, "AUC fold": 0.962962962962963, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 5}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9410208527855588, "AUC fold": 0.962962962962963, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 6}
+{"set ales": "highbeta PSD+FC", "C ales": 0.1, "scor intern": 0.9512916277622161, "AUC fold": 0.9444444444444444, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 7}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9428260192966075, "AUC fold": 0.9537037037037036, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 8}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9421413009648305, "AUC fold": 0.962962962962963, "tulburare": "Schizophrenia", "împărțirea": 2, "fold": 9}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.848002711722987, "AUC fold": 0.7222222222222222, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8378337505214853, "AUC fold": 0.8477366255144032, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "toate PSD+FC", "C ales": 0.1, "scor intern": 0.8349499374217771, "AUC fold": 0.9012345679012346, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.842129050201641, "AUC fold": 0.7489711934156379, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8339469475733555, "AUC fold": 0.8436213991769547, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8286660408844388, "AUC fold": 0.8806584362139918, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8299019607843137, "AUC fold": 0.85, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8259803921568627, "AUC fold": 0.9346153846153846, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8301470588235296, "AUC fold": 0.8769230769230769, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8257352941176471, "AUC fold": 0.9153846153846154, "tulburare": "Mood disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8678947368421053, "AUC fold": 0.9818181818181818, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8954489164086686, "AUC fold": 0.8727272727272727, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "theta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8887925696594428, "AUC fold": 0.85, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8810526315789472, "AUC fold": 0.84, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.9070897832817337, "AUC fold": 0.8200000000000001, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8879841761265908, "AUC fold": 0.8888888888888888, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "theta FC", "C ales": 1.0, "scor intern": 0.8824630202958375, "AUC fold": 0.9191919191919191, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.885455796353629, "AUC fold": 0.9696969696969696, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8949122807017543, "AUC fold": 0.8484848484848485, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8904643962848298, "AUC fold": 0.8282828282828283, "tulburare": "Anxiety disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.665686274509804, "AUC fold": 0.8200000000000001, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.6718954248366014, "AUC fold": 0.8, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "alpha FC", "C ales": 0.31622776601683794, "scor intern": 0.7354575163398692, "AUC fold": 0.5750000000000001, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.6947712418300653, "AUC fold": 0.7500000000000001, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.6980392156862745, "AUC fold": 0.9, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.723937908496732, "AUC fold": 0.6444444444444445, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.7115196078431373, "AUC fold": 0.711111111111111, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.6964869281045752, "AUC fold": 0.6666666666666667, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "alpha FC", "C ales": 0.31622776601683794, "scor intern": 0.7187908496732026, "AUC fold": 0.6666666666666667, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.7502450980392157, "AUC fold": 0.6000000000000001, "tulburare": "Obsessive compulsive disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "alpha PSD", "C ales": 1.0, "scor intern": 0.8373387857816923, "AUC fold": 0.8210526315789474, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "gamma PSD", "C ales": 0.31622776601683794, "scor intern": 0.8139049083685762, "AUC fold": 0.9649122807017544, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "gamma PSD+FC", "C ales": 3.1622776601683795, "scor intern": 0.8268102012046649, "AUC fold": 0.8421052631578948, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "beta FC", "C ales": 0.31622776601683794, "scor intern": 0.8208148381158763, "AUC fold": 0.8304093567251463, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "beta FC", "C ales": 0.31622776601683794, "scor intern": 0.8336176062819662, "AUC fold": 0.8128654970760234, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "delta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8148043293372013, "AUC fold": 0.8830409356725146, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.8242424242424242, "AUC fold": 0.8277777777777778, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.832578378945161, "AUC fold": 0.7777777777777778, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8341931424976409, "AUC fold": 0.9055555555555556, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.8389325783789452, "AUC fold": 0.7666666666666666, "tulburare": "Addictive disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8910253429435014, "AUC fold": 0.9153846153846154, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8846547314578004, "AUC fold": 0.8923076923076922, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8957296752693171, "AUC fold": 0.8888888888888888, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8936707225709783, "AUC fold": 0.9316239316239316, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9033829342013485, "AUC fold": 0.8803418803418803, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9002815882611278, "AUC fold": 0.8376068376068377, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "theta PSD+FC", "C ales": 0.1, "scor intern": 0.8850848639851197, "AUC fold": 0.8888888888888888, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8982097186700766, "AUC fold": 0.8666666666666667, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8900255754475704, "AUC fold": 0.8666666666666667, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.8966751918158566, "AUC fold": 0.8583333333333333, "tulburare": "Trauma and stress related disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8500840336134454, "AUC fold": 0.9, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8554808590102707, "AUC fold": 0.8200000000000001, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8435107376283847, "AUC fold": 0.72, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "highbeta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8449673202614381, "AUC fold": 0.6900000000000001, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "gamma FC", "C ales": 0.1, "scor intern": 0.847824463118581, "AUC fold": 0.7444444444444445, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "gamma PSD", "C ales": 0.1, "scor intern": 0.8397665732959851, "AUC fold": 0.7666666666666667, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8518300653594771, "AUC fold": 0.9277777777777778, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "gamma FC", "C ales": 0.1, "scor intern": 0.8241456582633052, "AUC fold": 0.9333333333333333, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "theta FC", "C ales": 0.03162277660168379, "scor intern": 0.8419234360410833, "AUC fold": 0.7611111111111111, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "theta FC", "C ales": 0.31622776601683794, "scor intern": 0.8578431372549019, "AUC fold": 0.7684210526315789, "tulburare": "Depressive disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8549019607843137, "AUC fold": 0.7857142857142857, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8392156862745098, "AUC fold": 0.9142857142857144, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8513574660633484, "AUC fold": 0.8, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8585972850678733, "AUC fold": 0.75, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.860708898944193, "AUC fold": 0.7333333333333333, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8564270152505447, "AUC fold": 0.6507936507936507, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8414488017429193, "AUC fold": 0.8253968253968254, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.8399782135076252, "AUC fold": 0.8253968253968254, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8267429193899781, "AUC fold": 0.9365079365079365, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "toate PSD+FC", "C ales": 0.1, "scor intern": 0.836165577342048, "AUC fold": 0.8412698412698413, "tulburare": "Bipolar disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8982887700534758, "AUC fold": 0.8500000000000001, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8746524064171123, "AUC fold": 0.9333333333333333, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.9016042780748663, "AUC fold": 0.7833333333333333, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8837433155080212, "AUC fold": 0.8666666666666667, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "theta FC", "C ales": 0.1, "scor intern": 0.8991443850267379, "AUC fold": 0.8599999999999999, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.9097682709447416, "AUC fold": 0.7222222222222222, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "theta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.887688651218063, "AUC fold": 0.7592592592592593, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8863814616755793, "AUC fold": 0.9259259259259259, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8930243612596553, "AUC fold": 0.7962962962962963, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "delta PSD", "C ales": 1.0, "scor intern": 0.8751158645276294, "AUC fold": 0.9629629629629629, "tulburare": "Panic disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "alpha PSD+FC", "C ales": 3.1622776601683795, "scor intern": 0.8766339869281046, "AUC fold": 0.76, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.31622776601683794, "scor intern": 0.8877450980392156, "AUC fold": 0.8600000000000001, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "alpha PSD+FC", "C ales": 1.0, "scor intern": 0.8991830065359476, "AUC fold": 0.9, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.9148692810457515, "AUC fold": 0.875, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.9148692810457515, "AUC fold": 0.775, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "alpha PSD+FC", "C ales": 1.0, "scor intern": 0.8945261437908496, "AUC fold": 1.0, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "alpha PSD+FC", "C ales": 1.0, "scor intern": 0.882516339869281, "AUC fold": 0.9333333333333333, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.9263071895424837, "AUC fold": 0.8222222222222223, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "toate PSD", "C ales": 0.31622776601683794, "scor intern": 0.8982843137254901, "AUC fold": 0.9777777777777777, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "alpha PSD+FC", "C ales": 3.1622776601683795, "scor intern": 0.897875816993464, "AUC fold": 0.9333333333333333, "tulburare": "Social anxiety disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8973567858515956, "AUC fold": 0.788888888888889, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "alpha PSD", "C ales": 3.1622776601683795, "scor intern": 0.8700427720107651, "AUC fold": 0.8555555555555556, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8580257593233374, "AUC fold": 0.9444444444444445, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8890138408304498, "AUC fold": 0.9777777777777779, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "alpha PSD", "C ales": 10.0, "scor intern": 0.8794117647058824, "AUC fold": 0.8666666666666666, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "toate PSD", "C ales": 3.1622776601683795, "scor intern": 0.8644463667820069, "AUC fold": 0.9777777777777779, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "highbeta PSD", "C ales": 1.0, "scor intern": 0.8959342560553634, "AUC fold": 0.8222222222222221, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "toate PSD", "C ales": 10.0, "scor intern": 0.8694204152249135, "AUC fold": 0.9444444444444444, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8857554786620531, "AUC fold": 0.9382716049382717, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "toate PSD", "C ales": 1.0, "scor intern": 0.8961216839677046, "AUC fold": 0.888888888888889, "tulburare": "Alcohol use disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.7915657439446366, "AUC fold": 0.9777777777777779, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8115051903114185, "AUC fold": 0.8333333333333333, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.8011678200692041, "AUC fold": 0.9555555555555556, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "toate FC", "C ales": 0.31622776601683794, "scor intern": 0.8117647058823529, "AUC fold": 0.7555555555555555, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "gamma PSD", "C ales": 0.31622776601683794, "scor intern": 0.8253027681660899, "AUC fold": 0.5777777777777777, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.8032559592464436, "AUC fold": 0.9222222222222223, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.8139081122645138, "AUC fold": 0.7888888888888889, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.7651792579777009, "AUC fold": 1.0, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.7909097462514417, "AUC fold": 0.8024691358024691, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "alpha FC", "C ales": 0.1, "scor intern": 0.8311394655901576, "AUC fold": 0.7777777777777778, "tulburare": "Behavioral addiction disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9369934640522877, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9432679738562092, "AUC fold": 0.9199999999999999, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.9610457516339869, "AUC fold": 0.7600000000000001, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.934640522875817, "AUC fold": 0.98, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.9296732026143791, "AUC fold": 0.92, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9428177196804647, "AUC fold": 0.888888888888889, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9324618736383442, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9335511982570808, "AUC fold": 0.9777777777777777, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "beta PSD", "C ales": 3.1622776601683795, "scor intern": 0.9577923021060275, "AUC fold": 0.9111111111111112, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "beta PSD", "C ales": 1.0, "scor intern": 0.9325344952795934, "AUC fold": 1.0, "tulburare": "Posttraumatic stress disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.9114845938375351, "AUC fold": 0.7999999999999999, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8809523809523808, "AUC fold": 0.8500000000000001, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "beta PSD+FC", "C ales": 3.1622776601683795, "scor intern": 0.8387488328664799, "AUC fold": 0.8333333333333335, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "delta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8680672268907562, "AUC fold": 0.8888888888888888, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "theta PSD", "C ales": 3.1622776601683795, "scor intern": 0.8578431372549019, "AUC fold": 0.9166666666666667, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "beta PSD", "C ales": 0.31622776601683794, "scor intern": 0.887410519763461, "AUC fold": 0.8055555555555556, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "beta PSD+FC", "C ales": 0.1, "scor intern": 0.8802676626206036, "AUC fold": 0.8611111111111112, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "beta PSD", "C ales": 0.1, "scor intern": 0.8717086834733893, "AUC fold": 0.6, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.8579831932773109, "AUC fold": 0.8333333333333333, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "theta PSD", "C ales": 1.0, "scor intern": 0.8873949579831933, "AUC fold": 0.7666666666666666, "tulburare": "Acute stress disorder", "împărțirea": 2, "fold": 9}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9473389355742297, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 0}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9680672268907564, "AUC fold": 0.9, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 1}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9806722689075629, "AUC fold": 0.9, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 2}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9798319327731093, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 3}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9747899159663866, "AUC fold": 0.9666666666666667, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 4}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9533924680983505, "AUC fold": 0.9722222222222222, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 5}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.989573607220666, "AUC fold": 0.9722222222222222, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 6}
+{"set ales": "delta FC", "C ales": 0.31622776601683794, "scor intern": 0.9695455960161843, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 7}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9697167755991286, "AUC fold": 0.9722222222222222, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 8}
+{"set ales": "delta FC", "C ales": 0.1, "scor intern": 0.9635076252723312, "AUC fold": 1.0, "tulburare": "Adjustment disorder", "împărțirea": 2, "fold": 9}

@@ -1,0 +1,12 @@
+{
+ "interna": {
+  "Addictive disorder": 0.5067333840418268,
+  "Anxiety disorder": -0.11410726369567284,
+  "Healthy control": 0.5457095386708462,
+  "Mood disorder": 0.1297223245242381,
+  "Obsessive compulsive disorder": 0.27831347378658633,
+  "Schizophrenia": -0.10690029948352828,
+  "Trauma and stress related disorder": -0.05021376246716978
+ },
+ "externa": -0.14211209513720352
+}
